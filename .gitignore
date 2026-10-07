@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# OpenMC generated output
+**/openmc_run/
+
+# NumPy binary data
+*.npz
+
+# Logs
+*.log
+
+# Windows downloaded-file metadata
+*:Zone.Identifier
