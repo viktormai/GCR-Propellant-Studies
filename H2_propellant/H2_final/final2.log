@@ -1,0 +1,957 @@
+nohup: ignoring input
+rho_u specified by hand: 4.2000000000e-03 g/cm^3
+[property-range] D2 table p grid 0.01-100 MPa, query 43 MPa -> OK
+Starting parallel solve on 40 cores.
+ad=1.0851502146e-05
+rho_u=4.2000000000e-03 g/cm^3
+xi=6.1996180734e-04 cm^-1
+q0=1.0005986086e+03 W/cm^3
+
+==============================
+Coupling iteration 0
+==============================
+
+[Outer 0] tint=5100.000 K
+  ts=307.3287 K -> new tint=9692.6713 K
+
+[Outer 1] tint=9692.671 K
+  [Inner 0] p=50.0000 MPa, t0_guess=100000.0000 K
+    t0=89085.3160 K, tave=65809.7885 K, p_new=29.9313 MPa
+  [Inner 1] p=29.9313 MPa, t0_guess=93539.5818 K
+    t0=80182.4165 K, tave=57792.1957 K, p_new=19.2962 MPa
+  [Inner 2] p=19.2962 MPa, t0_guess=84191.5373 K
+    t0=73289.3921 K, tave=51429.5069 K, p_new=13.5019 MPa
+  [Inner 3] p=13.5019 MPa, t0_guess=76953.8617 K
+    t0=67014.2543 K, tave=47246.0332 K, p_new=10.2912 MPa
+  [Inner 4] p=10.2912 MPa, t0_guess=70364.9670 K
+    t0=63169.4498 K, tave=45633.1656 K, p_new=8.5650 MPa
+  [Inner 5] p=8.5650 MPa, t0_guess=66327.9223 K
+    t0=60936.9123 K, tave=43444.7203 K, p_new=7.5380 MPa
+  [Inner 6] p=7.5380 MPa, t0_guess=63983.7579 K
+    t0=59695.6600 K, tave=43096.4780 K, p_new=6.9983 MPa
+  [Inner 7] p=6.9983 MPa, t0_guess=62680.4430 K
+    t0=58931.7792 K, tave=42634.1695 K, p_new=6.6939 MPa
+  [Inner 8] p=6.6939 MPa, t0_guess=61878.3682 K
+    t0=58257.2237 K, tave=41304.3835 K, p_new=6.4420 MPa
+  [Inner 9] p=6.4420 MPa, t0_guess=61170.0849 K
+    t0=57956.3546 K, tave=41513.1926 K, p_new=6.3317 MPa
+  [Inner 10] p=6.3317 MPa, t0_guess=60854.1723 K
+    t0=57683.9320 K, tave=40910.6029 K, p_new=6.2314 MPa
+  [Inner 11] p=6.2314 MPa, t0_guess=60568.1286 K
+    t0=57520.6018 K, tave=40798.9302 K, p_new=6.1729 MPa
+  ts=300.1778 K -> new tint=9699.8222 K
+                                %%%%%%%%%%%%%%%
+                           %%%%%%%%%%%%%%%%%%%%%%%%
+                        %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+                      %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+                    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+                   %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+                                    %%%%%%%%%%%%%%%%%%%%%%%%
+                                     %%%%%%%%%%%%%%%%%%%%%%%%
+                 ###############      %%%%%%%%%%%%%%%%%%%%%%%%
+                ##################     %%%%%%%%%%%%%%%%%%%%%%%
+                ###################     %%%%%%%%%%%%%%%%%%%%%%%
+                ####################     %%%%%%%%%%%%%%%%%%%%%%
+                #####################     %%%%%%%%%%%%%%%%%%%%%
+                ######################     %%%%%%%%%%%%%%%%%%%%
+                #######################     %%%%%%%%%%%%%%%%%%
+                 #######################     %%%%%%%%%%%%%%%%%
+                 ######################     %%%%%%%%%%%%%%%%%
+                  ####################     %%%%%%%%%%%%%%%%%
+                    #################     %%%%%%%%%%%%%%%%%
+                     ###############     %%%%%%%%%%%%%%%%
+                       ############     %%%%%%%%%%%%%%%
+                          ########     %%%%%%%%%%%%%%
+                                      %%%%%%%%%%%
+
+                 | The OpenMC Monte Carlo Code
+       Copyright | 2011-2025 MIT, UChicago Argonne LLC, and contributors
+         License | https://docs.openmc.org/en/latest/license.html
+         Version | 0.15.2
+     Commit Hash | e23760b0264c66fb7bb373aa0596801e5209d920
+       Date/Time | 2026-10-20 19:44:41
+   MPI Processes | 1
+  OpenMP Threads | 40
+
+ Reading settings XML file...
+ Reading cross sections XML file...
+ Reading materials XML file...
+ Reading geometry XML file...
+ Reading U233 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/U233.h5
+ Reading H2 from /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/H2.h5
+ Reading W180 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/W180.h5
+ Reading W182 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/W182.h5
+ Reading W183 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/W183.h5
+ Reading W184 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/W184.h5
+ Reading W186 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/W186.h5
+ Reading Be9 from /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/Be9.h5
+ Reading O16 from /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/O16.h5
+ Reading Al27 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/Al27.h5
+ Reading V50 from /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/V50.h5
+ Reading Fe56 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/Fe56.h5
+ Reading Ti48 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/Ti48.h5
+ Minimum neutron data temperature: 294 K
+ Maximum neutron data temperature: 100000 K
+ Reading tallies XML file...
+ Preparing distributed cell instances...
+ Reading plot XML file...
+ Writing summary.h5 file...
+ Maximum neutron transport energy: 20000000 eV for U233
+ Initializing source particles...
+
+ ====================>     K EIGENVALUE SIMULATION     <====================
+
+  Bat./Gen.      k            Average k
+  =========   ========   ====================
+        1/1    0.99089
+        2/1    1.01654
+        3/1    1.00296
+        4/1    1.00371
+        5/1    0.99860
+        6/1    1.00892
+        7/1    0.99518
+        8/1    0.99798
+        9/1    1.00691
+       10/1    1.02207
+       11/1    1.00833
+       12/1    1.00808    1.00821 +/- 0.00013
+       13/1    1.01671    1.01104 +/- 0.00283
+       14/1    1.00380    1.00923 +/- 0.00270
+       15/1    1.02822    1.01303 +/- 0.00434
+       16/1    1.00365    1.01147 +/- 0.00387
+       17/1    0.99730    1.00944 +/- 0.00385
+       18/1    1.00228    1.00855 +/- 0.00345
+       19/1    1.00747    1.00843 +/- 0.00304
+       20/1    1.00942    1.00853 +/- 0.00272
+       21/1    1.00076    1.00782 +/- 0.00256
+       22/1    1.00189    1.00733 +/- 0.00239
+       23/1    1.00597    1.00722 +/- 0.00220
+       24/1    1.01543    1.00781 +/- 0.00212
+       25/1    1.00302    1.00749 +/- 0.00200
+       26/1    0.99329    1.00660 +/- 0.00207
+       27/1    1.02173    1.00749 +/- 0.00214
+       28/1    0.99769    1.00695 +/- 0.00209
+       29/1    0.99597    1.00637 +/- 0.00206
+       30/1    1.00894    1.00650 +/- 0.00196
+       31/1    0.98867    1.00565 +/- 0.00205
+       32/1    1.00475    1.00561 +/- 0.00195
+       33/1    1.00579    1.00562 +/- 0.00186
+       34/1    1.01886    1.00617 +/- 0.00187
+       35/1    1.00161    1.00599 +/- 0.00180
+       36/1    0.99529    1.00557 +/- 0.00178
+       37/1    1.00604    1.00559 +/- 0.00171
+       38/1    1.00746    1.00566 +/- 0.00165
+       39/1    1.02538    1.00634 +/- 0.00173
+       40/1    1.01489    1.00662 +/- 0.00170
+       41/1    0.99513    1.00625 +/- 0.00168
+       42/1    1.00334    1.00616 +/- 0.00163
+       43/1    0.99680    1.00588 +/- 0.00161
+       44/1    1.01265    1.00608 +/- 0.00157
+       45/1    0.99027    1.00563 +/- 0.00159
+       46/1    1.01255    1.00582 +/- 0.00156
+       47/1    1.00715    1.00585 +/- 0.00152
+       48/1    0.99202    1.00549 +/- 0.00152
+       49/1    0.98976    1.00509 +/- 0.00153
+       50/1    1.01126    1.00524 +/- 0.00150
+ Creating state point statepoint.50.h5...
+
+ =======================>     TIMING STATISTICS     <=======================
+
+ Total time for initialization     = 2.8214e+00 seconds
+   Reading cross sections          = 2.6894e+00 seconds
+ Total time in simulation          = 1.1613e+02 seconds
+   Time in transport only          = 1.1595e+02 seconds
+   Time in inactive batches        = 2.0852e+01 seconds
+   Time in active batches          = 9.5282e+01 seconds
+   Time synchronizing fission bank = 1.2304e-01 seconds
+     Sampling source sites         = 1.0723e-01 seconds
+     SEND/RECV source sites        = 1.5663e-02 seconds
+   Time accumulating tallies       = 4.7913e-04 seconds
+   Time writing statepoints        = 8.6268e-03 seconds
+ Total time for finalization       = 3.0166e-04 seconds
+ Total time elapsed                = 1.1906e+02 seconds
+ Calculation Rate (inactive)       = 14386.9 particles/second
+ Calculation Rate (active)         = 12594.2 particles/second
+
+ ============================>     RESULTS     <============================
+
+ k-effective (Collision)     = 1.00696 +/- 0.00121
+ k-effective (Track-length)  = 1.00524 +/- 0.00150
+ k-effective (Absorption)    = 1.00694 +/- 0.00118
+ Combined k-effective        = 1.00652 +/- 0.00120
+ Leakage Fraction            = 0.00774 +/- 0.00009
+
+  OpenMC source updated. Relative source change = 1.665395e-01
+  Coupling power-profile change (diagnostic) = 1.665395e-01
+  Coupling temperature-profile change        = inf
+
+==============================
+Coupling iteration 1
+==============================
+
+[Outer 0] tint=5100.000 K
+  ts=307.3287 K -> new tint=9692.6713 K
+
+[Outer 1] tint=9692.671 K
+  [Inner 0] p=50.0000 MPa, t0_guess=100000.0000 K
+    t0=87140.4116 K, tave=63294.4123 K, p_new=29.7428 MPa
+  [Inner 1] p=29.7428 MPa, t0_guess=91497.4322 K
+    t0=78481.3239 K, tave=56525.3495 K, p_new=19.1070 MPa
+  [Inner 2] p=19.1070 MPa, t0_guess=82405.3901 K
+    t0=71734.5370 K, tave=52012.1405 K, p_new=13.4509 MPa
+  [Inner 3] p=13.4509 MPa, t0_guess=75321.2638 K
+    t0=65614.0692 K, tave=47330.9148 K, p_new=10.2721 MPa
+  [Inner 4] p=10.2721 MPa, t0_guess=68894.7727 K
+    t0=61849.5976 K, tave=45507.7926 K, p_new=8.5461 MPa
+  [Inner 5] p=8.5461 MPa, t0_guess=64942.0774 K
+    t0=59663.7063 K, tave=43371.9185 K, p_new=7.5230 MPa
+  [Inner 6] p=7.5230 MPa, t0_guess=62646.8916 K
+    t0=58448.3885 K, tave=42975.3504 K, p_new=6.9818 MPa
+  [Inner 7] p=6.9818 MPa, t0_guess=61370.8079 K
+    t0=57700.4681 K, tave=42518.8664 K, p_new=6.6770 MPa
+  [Inner 8] p=6.6770 MPa, t0_guess=60585.4916 K
+    t0=57067.1273 K, tave=41392.9314 K, p_new=6.4402 MPa
+  [Inner 9] p=6.4402 MPa, t0_guess=59920.4836 K
+    t0=56772.4044 K, tave=41468.3286 K, p_new=6.3274 MPa
+  [Inner 10] p=6.3274 MPa, t0_guess=59611.0246 K
+    t0=56525.5340 K, tave=41012.3400 K, p_new=6.2369 MPa
+  ts=300.1816 K -> new tint=9699.8184 K
+                                %%%%%%%%%%%%%%%
+                           %%%%%%%%%%%%%%%%%%%%%%%%
+                        %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+                      %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+                    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+                   %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+                                    %%%%%%%%%%%%%%%%%%%%%%%%
+                                     %%%%%%%%%%%%%%%%%%%%%%%%
+                 ###############      %%%%%%%%%%%%%%%%%%%%%%%%
+                ##################     %%%%%%%%%%%%%%%%%%%%%%%
+                ###################     %%%%%%%%%%%%%%%%%%%%%%%
+                ####################     %%%%%%%%%%%%%%%%%%%%%%
+                #####################     %%%%%%%%%%%%%%%%%%%%%
+                ######################     %%%%%%%%%%%%%%%%%%%%
+                #######################     %%%%%%%%%%%%%%%%%%
+                 #######################     %%%%%%%%%%%%%%%%%
+                 ######################     %%%%%%%%%%%%%%%%%
+                  ####################     %%%%%%%%%%%%%%%%%
+                    #################     %%%%%%%%%%%%%%%%%
+                     ###############     %%%%%%%%%%%%%%%%
+                       ############     %%%%%%%%%%%%%%%
+                          ########     %%%%%%%%%%%%%%
+                                      %%%%%%%%%%%
+
+                 | The OpenMC Monte Carlo Code
+       Copyright | 2011-2025 MIT, UChicago Argonne LLC, and contributors
+         License | https://docs.openmc.org/en/latest/license.html
+         Version | 0.15.2
+     Commit Hash | e23760b0264c66fb7bb373aa0596801e5209d920
+       Date/Time | 2026-10-20 19:48:19
+   MPI Processes | 1
+  OpenMP Threads | 40
+
+ Reading settings XML file...
+ Reading cross sections XML file...
+ Reading materials XML file...
+ Reading geometry XML file...
+ Reading U233 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/U233.h5
+ Reading H2 from /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/H2.h5
+ Reading W180 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/W180.h5
+ Reading W182 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/W182.h5
+ Reading W183 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/W183.h5
+ Reading W184 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/W184.h5
+ Reading W186 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/W186.h5
+ Reading Be9 from /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/Be9.h5
+ Reading O16 from /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/O16.h5
+ Reading Al27 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/Al27.h5
+ Reading V50 from /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/V50.h5
+ Reading Fe56 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/Fe56.h5
+ Reading Ti48 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/Ti48.h5
+ Minimum neutron data temperature: 294 K
+ Maximum neutron data temperature: 100000 K
+ Reading tallies XML file...
+ Preparing distributed cell instances...
+ Reading plot XML file...
+ Writing summary.h5 file...
+ Maximum neutron transport energy: 20000000 eV for U233
+ Initializing source particles...
+
+ ====================>     K EIGENVALUE SIMULATION     <====================
+
+  Bat./Gen.      k            Average k
+  =========   ========   ====================
+        1/1    0.99008
+        2/1    0.99434
+        3/1    0.99489
+        4/1    1.01213
+        5/1    1.00641
+        6/1    0.99861
+        7/1    1.00196
+        8/1    0.99547
+        9/1    1.00554
+       10/1    0.99855
+       11/1    0.99495
+       12/1    1.00060    0.99777 +/- 0.00283
+       13/1    1.01742    1.00432 +/- 0.00675
+       14/1    1.00020    1.00329 +/- 0.00488
+       15/1    0.98866    1.00036 +/- 0.00478
+       16/1    0.99676    0.99976 +/- 0.00395
+       17/1    1.00431    1.00041 +/- 0.00340
+       18/1    1.00617    1.00113 +/- 0.00303
+       19/1    1.01887    1.00310 +/- 0.00332
+       20/1    1.00642    1.00343 +/- 0.00299
+       21/1    0.99070    1.00228 +/- 0.00294
+       22/1    1.01068    1.00298 +/- 0.00277
+       23/1    1.00938    1.00347 +/- 0.00260
+       24/1    1.00272    1.00342 +/- 0.00241
+       25/1    1.00686    1.00365 +/- 0.00225
+       26/1    0.99311    1.00299 +/- 0.00221
+       27/1    0.99256    1.00237 +/- 0.00216
+       28/1    0.99786    1.00212 +/- 0.00205
+       29/1    0.99531    1.00176 +/- 0.00198
+       30/1    1.00780    1.00207 +/- 0.00190
+       31/1    1.00921    1.00241 +/- 0.00184
+       32/1    1.02506    1.00344 +/- 0.00203
+       33/1    0.98177    1.00249 +/- 0.00216
+       34/1    0.99622    1.00223 +/- 0.00208
+       35/1    0.99856    1.00208 +/- 0.00200
+       36/1    1.00041    1.00202 +/- 0.00193
+       37/1    1.01799    1.00261 +/- 0.00195
+       38/1    1.01646    1.00311 +/- 0.00194
+       39/1    1.00365    1.00313 +/- 0.00187
+       40/1    1.00734    1.00327 +/- 0.00181
+       41/1    0.98440    1.00266 +/- 0.00186
+       42/1    1.00361    1.00269 +/- 0.00180
+       43/1    1.01647    1.00310 +/- 0.00179
+       44/1    1.01991    1.00360 +/- 0.00181
+       45/1    1.01565    1.00394 +/- 0.00179
+       46/1    1.00389    1.00394 +/- 0.00174
+       47/1    1.01991    1.00437 +/- 0.00174
+       48/1    1.02956    1.00504 +/- 0.00182
+       49/1    1.00644    1.00507 +/- 0.00178
+       50/1    1.00035    1.00495 +/- 0.00173
+ Creating state point statepoint.50.h5...
+
+ =======================>     TIMING STATISTICS     <=======================
+
+ Total time for initialization     = 2.8131e+00 seconds
+   Reading cross sections          = 2.6805e+00 seconds
+ Total time in simulation          = 1.1643e+02 seconds
+   Time in transport only          = 1.1618e+02 seconds
+   Time in inactive batches        = 2.0419e+01 seconds
+   Time in active batches          = 9.6015e+01 seconds
+   Time synchronizing fission bank = 1.1845e-01 seconds
+     Sampling source sites         = 1.0323e-01 seconds
+     SEND/RECV source sites        = 1.5064e-02 seconds
+   Time accumulating tallies       = 6.6886e-02 seconds
+   Time writing statepoints        = 8.9748e-03 seconds
+ Total time for finalization       = 3.5829e-04 seconds
+ Total time elapsed                = 1.1935e+02 seconds
+ Calculation Rate (inactive)       = 14691.9 particles/second
+ Calculation Rate (active)         = 12498 particles/second
+
+ ============================>     RESULTS     <============================
+
+ k-effective (Collision)     = 1.00417 +/- 0.00123
+ k-effective (Track-length)  = 1.00495 +/- 0.00173
+ k-effective (Absorption)    = 1.00414 +/- 0.00122
+ Combined k-effective        = 1.00429 +/- 0.00122
+ Leakage Fraction            = 0.00763 +/- 0.00007
+
+  OpenMC source updated. Relative source change = 1.001973e-01
+  Coupling power-profile change (diagnostic) = 1.001973e-01
+  Coupling temperature-profile change        = 1.484972e-02
+
+==============================
+Coupling iteration 2
+==============================
+
+[Outer 0] tint=5100.000 K
+  ts=307.3287 K -> new tint=9692.6713 K
+
+[Outer 1] tint=9692.671 K
+  [Inner 0] p=50.0000 MPa, t0_guess=100000.0000 K
+    t0=86382.9832 K, tave=64335.4770 K, p_new=29.8209 MPa
+  [Inner 1] p=29.8209 MPa, t0_guess=90702.1324 K
+    t0=77750.1462 K, tave=57182.5502 K, p_new=19.1953 MPa
+  [Inner 2] p=19.1953 MPa, t0_guess=81637.6535 K
+    t0=71066.2162 K, tave=52775.4758 K, p_new=13.5523 MPa
+  [Inner 3] p=13.5523 MPa, t0_guess=74619.5271 K
+    t0=64956.8823 K, tave=47736.9929 K, p_new=10.3532 MPa
+  [Inner 4] p=10.3532 MPa, t0_guess=68204.7264 K
+    t0=61230.1153 K, tave=45793.8272 K, p_new=8.6081 MPa
+  [Inner 5] p=8.6081 MPa, t0_guess=64291.6211 K
+    t0=59066.1179 K, tave=43813.4779 K, p_new=7.5871 MPa
+  [Inner 6] p=7.5871 MPa, t0_guess=62019.4238 K
+    t0=57862.9726 K, tave=43298.9537 K, p_new=7.0381 MPa
+  [Inner 7] p=7.0381 MPa, t0_guess=60756.1213 K
+    t0=57122.5434 K, tave=42840.5415 K, p_new=6.7292 MPa
+  [Inner 8] p=6.7292 MPa, t0_guess=59978.6706 K
+    t0=56416.5034 K, tave=41449.0597 K, p_new=6.4705 MPa
+  [Inner 9] p=6.4705 MPa, t0_guess=59237.3286 K
+    t0=56125.1407 K, tave=41614.4850 K, p_new=6.3536 MPa
+  [Inner 10] p=6.3536 MPa, t0_guess=58931.3977 K
+    t0=55845.6532 K, tave=41041.9322 K, p_new=6.2522 MPa
+  [Inner 11] p=6.2522 MPa, t0_guess=58637.9358 K
+    t0=55686.9301 K, tave=40928.2745 K, p_new=6.1930 MPa
+  ts=300.1790 K -> new tint=9699.8210 K
+                                %%%%%%%%%%%%%%%
+                           %%%%%%%%%%%%%%%%%%%%%%%%
+                        %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+                      %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+                    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+                   %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+                                    %%%%%%%%%%%%%%%%%%%%%%%%
+                                     %%%%%%%%%%%%%%%%%%%%%%%%
+                 ###############      %%%%%%%%%%%%%%%%%%%%%%%%
+                ##################     %%%%%%%%%%%%%%%%%%%%%%%
+                ###################     %%%%%%%%%%%%%%%%%%%%%%%
+                ####################     %%%%%%%%%%%%%%%%%%%%%%
+                #####################     %%%%%%%%%%%%%%%%%%%%%
+                ######################     %%%%%%%%%%%%%%%%%%%%
+                #######################     %%%%%%%%%%%%%%%%%%
+                 #######################     %%%%%%%%%%%%%%%%%
+                 ######################     %%%%%%%%%%%%%%%%%
+                  ####################     %%%%%%%%%%%%%%%%%
+                    #################     %%%%%%%%%%%%%%%%%
+                     ###############     %%%%%%%%%%%%%%%%
+                       ############     %%%%%%%%%%%%%%%
+                          ########     %%%%%%%%%%%%%%
+                                      %%%%%%%%%%%
+
+                 | The OpenMC Monte Carlo Code
+       Copyright | 2011-2025 MIT, UChicago Argonne LLC, and contributors
+         License | https://docs.openmc.org/en/latest/license.html
+         Version | 0.15.2
+     Commit Hash | e23760b0264c66fb7bb373aa0596801e5209d920
+       Date/Time | 2026-10-20 19:51:53
+   MPI Processes | 1
+  OpenMP Threads | 40
+
+ Reading settings XML file...
+ Reading cross sections XML file...
+ Reading materials XML file...
+ Reading geometry XML file...
+ Reading U233 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/U233.h5
+ Reading H2 from /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/H2.h5
+ Reading W180 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/W180.h5
+ Reading W182 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/W182.h5
+ Reading W183 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/W183.h5
+ Reading W184 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/W184.h5
+ Reading W186 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/W186.h5
+ Reading Be9 from /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/Be9.h5
+ Reading O16 from /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/O16.h5
+ Reading Al27 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/Al27.h5
+ Reading V50 from /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/V50.h5
+ Reading Fe56 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/Fe56.h5
+ Reading Ti48 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/Ti48.h5
+ Minimum neutron data temperature: 294 K
+ Maximum neutron data temperature: 100000 K
+ Reading tallies XML file...
+ Preparing distributed cell instances...
+ Reading plot XML file...
+ Writing summary.h5 file...
+ Maximum neutron transport energy: 20000000 eV for U233
+ Initializing source particles...
+
+ ====================>     K EIGENVALUE SIMULATION     <====================
+
+  Bat./Gen.      k            Average k
+  =========   ========   ====================
+        1/1    0.98683
+        2/1    1.00804
+        3/1    1.00554
+        4/1    1.00442
+        5/1    0.99518
+        6/1    0.99409
+        7/1    1.01902
+        8/1    0.98170
+        9/1    0.98998
+       10/1    1.00570
+       11/1    1.01159
+       12/1    1.00290    1.00725 +/- 0.00435
+       13/1    1.00137    1.00529 +/- 0.00318
+       14/1    0.99715    1.00325 +/- 0.00303
+       15/1    1.01185    1.00497 +/- 0.00291
+       16/1    0.99427    1.00319 +/- 0.00297
+       17/1    1.00888    1.00400 +/- 0.00264
+       18/1    0.98541    1.00168 +/- 0.00326
+       19/1    0.99605    1.00105 +/- 0.00294
+       20/1    0.99560    1.00051 +/- 0.00269
+       21/1    1.00417    1.00084 +/- 0.00245
+       22/1    0.98861    0.99982 +/- 0.00246
+       23/1    1.01160    1.00073 +/- 0.00244
+       24/1    1.00353    1.00093 +/- 0.00227
+       25/1    0.99944    1.00083 +/- 0.00211
+       26/1    0.99253    1.00031 +/- 0.00204
+       27/1    0.99861    1.00021 +/- 0.00192
+       28/1    1.01596    1.00108 +/- 0.00201
+       29/1    1.03128    1.00267 +/- 0.00248
+       30/1    1.01572    1.00333 +/- 0.00244
+       31/1    0.99855    1.00310 +/- 0.00233
+       32/1    1.00074    1.00299 +/- 0.00223
+       33/1    1.00943    1.00327 +/- 0.00215
+       34/1    1.01445    1.00374 +/- 0.00211
+       35/1    0.99290    1.00330 +/- 0.00207
+       36/1    1.01076    1.00359 +/- 0.00201
+       37/1    0.99358    1.00322 +/- 0.00197
+       38/1    1.02062    1.00384 +/- 0.00199
+       39/1    1.00809    1.00399 +/- 0.00193
+       40/1    1.01073    1.00421 +/- 0.00188
+       41/1    1.00383    1.00420 +/- 0.00182
+       42/1    0.99726    1.00398 +/- 0.00177
+       43/1    1.00532    1.00402 +/- 0.00172
+       44/1    1.00468    1.00404 +/- 0.00167
+       45/1    1.01098    1.00424 +/- 0.00163
+       46/1    1.01031    1.00441 +/- 0.00159
+       47/1    1.00916    1.00454 +/- 0.00155
+       48/1    1.00336    1.00451 +/- 0.00151
+       49/1    1.01145    1.00469 +/- 0.00149
+       50/1    1.00399    1.00467 +/- 0.00145
+ Creating state point statepoint.50.h5...
+
+ =======================>     TIMING STATISTICS     <=======================
+
+ Total time for initialization     = 2.8148e+00 seconds
+   Reading cross sections          = 2.6841e+00 seconds
+ Total time in simulation          = 1.1560e+02 seconds
+   Time in transport only          = 1.1533e+02 seconds
+   Time in inactive batches        = 2.0354e+01 seconds
+   Time in active batches          = 9.5248e+01 seconds
+   Time synchronizing fission bank = 1.2370e-01 seconds
+     Sampling source sites         = 1.0814e-01 seconds
+     SEND/RECV source sites        = 1.5406e-02 seconds
+   Time accumulating tallies       = 8.4469e-02 seconds
+   Time writing statepoints        = 8.8770e-03 seconds
+ Total time for finalization       = 3.8138e-04 seconds
+ Total time elapsed                = 1.1852e+02 seconds
+ Calculation Rate (inactive)       = 14738.8 particles/second
+ Calculation Rate (active)         = 12598.8 particles/second
+
+ ============================>     RESULTS     <============================
+
+ k-effective (Collision)     = 1.00096 +/- 0.00106
+ k-effective (Track-length)  = 1.00467 +/- 0.00145
+ k-effective (Absorption)    = 1.00095 +/- 0.00101
+ Combined k-effective        = 1.00198 +/- 0.00101
+ Leakage Fraction            = 0.00773 +/- 0.00008
+
+  OpenMC source updated. Relative source change = 5.898903e-02
+  Coupling power-profile change (diagnostic) = 5.898903e-02
+  Coupling temperature-profile change        = 1.188007e-02
+
+==============================
+Coupling iteration 3
+==============================
+
+[Outer 0] tint=5100.000 K
+  ts=307.3287 K -> new tint=9692.6713 K
+
+[Outer 1] tint=9692.671 K
+  [Inner 0] p=50.0000 MPa, t0_guess=100000.0000 K
+    t0=85720.3068 K, tave=63786.1870 K, p_new=29.7797 MPa
+  [Inner 1] p=29.7797 MPa, t0_guess=90006.3221 K
+    t0=77153.6955 K, tave=56933.1676 K, p_new=19.1560 MPa
+  [Inner 2] p=19.1560 MPa, t0_guess=81011.3802 K
+    t0=70521.0405 K, tave=52883.9253 K, p_new=13.5408 MPa
+  [Inner 3] p=13.5408 MPa, t0_guess=74047.0925 K
+    t0=64458.5736 K, tave=47778.7874 K, p_new=10.3506 MPa
+  [Inner 4] p=10.3506 MPa, t0_guess=67681.5022 K
+    t0=60760.3960 K, tave=45769.8713 K, p_new=8.6050 MPa
+  [Inner 5] p=8.6050 MPa, t0_guess=63798.4158 K
+    t0=58612.9994 K, tave=43806.1409 K, p_new=7.5850 MPa
+  [Inner 6] p=7.5850 MPa, t0_guess=61543.6494 K
+    t0=57419.0839 K, tave=43271.9195 K, p_new=7.0350 MPa
+  [Inner 7] p=7.0350 MPa, t0_guess=60290.0381 K
+    t0=56684.3348 K, tave=42813.2437 K, p_new=6.7256 MPa
+  [Inner 8] p=6.7256 MPa, t0_guess=59518.5516 K
+    t0=55977.8264 K, tave=41433.2014 K, p_new=6.4675 MPa
+  [Inner 9] p=6.4675 MPa, t0_guess=58776.7177 K
+    t0=55688.7292 K, tave=41580.2001 K, p_new=6.3495 MPa
+  [Inner 10] p=6.3495 MPa, t0_guess=58473.1657 K
+    t0=55410.7502 K, tave=41023.5549 K, p_new=6.2488 MPa
+  [Inner 11] p=6.2488 MPa, t0_guess=58181.2877 K
+    t0=55254.5302 K, tave=40911.0823 K, p_new=6.1900 MPa
+  ts=300.1788 K -> new tint=9699.8212 K
+                                %%%%%%%%%%%%%%%
+                           %%%%%%%%%%%%%%%%%%%%%%%%
+                        %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+                      %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+                    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+                   %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+                                    %%%%%%%%%%%%%%%%%%%%%%%%
+                                     %%%%%%%%%%%%%%%%%%%%%%%%
+                 ###############      %%%%%%%%%%%%%%%%%%%%%%%%
+                ##################     %%%%%%%%%%%%%%%%%%%%%%%
+                ###################     %%%%%%%%%%%%%%%%%%%%%%%
+                ####################     %%%%%%%%%%%%%%%%%%%%%%
+                #####################     %%%%%%%%%%%%%%%%%%%%%
+                ######################     %%%%%%%%%%%%%%%%%%%%
+                #######################     %%%%%%%%%%%%%%%%%%
+                 #######################     %%%%%%%%%%%%%%%%%
+                 ######################     %%%%%%%%%%%%%%%%%
+                  ####################     %%%%%%%%%%%%%%%%%
+                    #################     %%%%%%%%%%%%%%%%%
+                     ###############     %%%%%%%%%%%%%%%%
+                       ############     %%%%%%%%%%%%%%%
+                          ########     %%%%%%%%%%%%%%
+                                      %%%%%%%%%%%
+
+                 | The OpenMC Monte Carlo Code
+       Copyright | 2011-2025 MIT, UChicago Argonne LLC, and contributors
+         License | https://docs.openmc.org/en/latest/license.html
+         Version | 0.15.2
+     Commit Hash | e23760b0264c66fb7bb373aa0596801e5209d920
+       Date/Time | 2026-10-20 19:55:26
+   MPI Processes | 1
+  OpenMP Threads | 40
+
+ Reading settings XML file...
+ Reading cross sections XML file...
+ Reading materials XML file...
+ Reading geometry XML file...
+ Reading U233 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/U233.h5
+ Reading H2 from /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/H2.h5
+ Reading W180 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/W180.h5
+ Reading W182 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/W182.h5
+ Reading W183 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/W183.h5
+ Reading W184 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/W184.h5
+ Reading W186 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/W186.h5
+ Reading Be9 from /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/Be9.h5
+ Reading O16 from /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/O16.h5
+ Reading Al27 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/Al27.h5
+ Reading V50 from /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/V50.h5
+ Reading Fe56 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/Fe56.h5
+ Reading Ti48 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/Ti48.h5
+ Minimum neutron data temperature: 294 K
+ Maximum neutron data temperature: 100000 K
+ Reading tallies XML file...
+ Preparing distributed cell instances...
+ Reading plot XML file...
+ Writing summary.h5 file...
+ Maximum neutron transport energy: 20000000 eV for U233
+ Initializing source particles...
+
+ ====================>     K EIGENVALUE SIMULATION     <====================
+
+  Bat./Gen.      k            Average k
+  =========   ========   ====================
+        1/1    0.98899
+        2/1    0.98825
+        3/1    0.98905
+        4/1    0.99902
+        5/1    0.99434
+        6/1    0.99847
+        7/1    0.97990
+        8/1    0.99712
+        9/1    0.99987
+       10/1    0.98850
+       11/1    0.99596
+       12/1    0.99501    0.99549 +/- 0.00047
+       13/1    0.99893    0.99664 +/- 0.00118
+       14/1    1.01581    1.00143 +/- 0.00486
+       15/1    0.99285    0.99971 +/- 0.00414
+       16/1    1.00089    0.99991 +/- 0.00339
+       17/1    1.01776    1.00246 +/- 0.00383
+       18/1    1.00938    1.00332 +/- 0.00343
+       19/1    0.98795    1.00162 +/- 0.00347
+       20/1    0.99478    1.00093 +/- 0.00318
+       21/1    1.00072    1.00091 +/- 0.00288
+       22/1    1.00220    1.00102 +/- 0.00263
+       23/1    0.99879    1.00085 +/- 0.00243
+       24/1    0.99294    1.00028 +/- 0.00232
+       25/1    0.98815    0.99947 +/- 0.00230
+       26/1    0.99071    0.99893 +/- 0.00222
+       27/1    1.00671    0.99938 +/- 0.00214
+       28/1    1.00197    0.99953 +/- 0.00202
+       29/1    1.01036    1.00010 +/- 0.00199
+       30/1    0.98087    0.99914 +/- 0.00212
+       31/1    0.99701    0.99904 +/- 0.00202
+       32/1    1.00380    0.99925 +/- 0.00194
+       33/1    0.98634    0.99869 +/- 0.00194
+       34/1    1.00579    0.99899 +/- 0.00188
+       35/1    1.00759    0.99933 +/- 0.00183
+       36/1    0.98411    0.99875 +/- 0.00186
+       37/1    1.00427    0.99895 +/- 0.00180
+       38/1    0.97921    0.99824 +/- 0.00187
+       39/1    0.98934    0.99794 +/- 0.00183
+       40/1    1.00627    0.99822 +/- 0.00179
+       41/1    0.98076    0.99765 +/- 0.00182
+       42/1    1.00830    0.99799 +/- 0.00179
+       43/1    0.99268    0.99782 +/- 0.00175
+       44/1    0.99537    0.99775 +/- 0.00170
+       45/1    1.01743    0.99831 +/- 0.00174
+       46/1    0.99862    0.99832 +/- 0.00169
+       47/1    0.99584    0.99826 +/- 0.00165
+       48/1    1.00512    0.99844 +/- 0.00161
+       49/1    0.99250    0.99828 +/- 0.00158
+       50/1    1.00429    0.99843 +/- 0.00154
+ Creating state point statepoint.50.h5...
+
+ =======================>     TIMING STATISTICS     <=======================
+
+ Total time for initialization     = 2.7976e+00 seconds
+   Reading cross sections          = 2.6669e+00 seconds
+ Total time in simulation          = 1.1560e+02 seconds
+   Time in transport only          = 1.1537e+02 seconds
+   Time in inactive batches        = 2.0361e+01 seconds
+   Time in active batches          = 9.5243e+01 seconds
+   Time synchronizing fission bank = 1.2021e-01 seconds
+     Sampling source sites         = 1.0429e-01 seconds
+     SEND/RECV source sites        = 1.5777e-02 seconds
+   Time accumulating tallies       = 4.5140e-02 seconds
+   Time writing statepoints        = 8.8130e-03 seconds
+ Total time for finalization       = 3.1486e-04 seconds
+ Total time elapsed                = 1.1851e+02 seconds
+ Calculation Rate (inactive)       = 14733.8 particles/second
+ Calculation Rate (active)         = 12599.3 particles/second
+
+ ============================>     RESULTS     <============================
+
+ k-effective (Collision)     = 1.00108 +/- 0.00097
+ k-effective (Track-length)  = 0.99843 +/- 0.00154
+ k-effective (Absorption)    = 1.00115 +/- 0.00096
+ Combined k-effective        = 1.00054 +/- 0.00097
+ Leakage Fraction            = 0.00750 +/- 0.00009
+
+  OpenMC source updated. Relative source change = 3.534573e-02
+  Coupling power-profile change (diagnostic) = 3.534573e-02
+  Coupling temperature-profile change        = 6.061909e-03
+
+==============================
+Coupling iteration 4
+==============================
+
+[Outer 0] tint=5100.000 K
+  ts=307.3287 K -> new tint=9692.6713 K
+
+[Outer 1] tint=9692.671 K
+  [Inner 0] p=50.0000 MPa, t0_guess=100000.0000 K
+    t0=85720.3068 K, tave=65359.4473 K, p_new=29.8976 MPa
+  [Inner 1] p=29.8976 MPa, t0_guess=90006.3221 K
+    t0=77153.6955 K, tave=58126.0930 K, p_new=19.3044 MPa
+  [Inner 2] p=19.3044 MPa, t0_guess=81011.3802 K
+    t0=69980.0470 K, tave=51514.5055 K, p_new=13.5123 MPa
+  [Inner 3] p=13.5123 MPa, t0_guess=73479.0494 K
+    t0=64044.1377 K, tave=47349.8957 K, p_new=10.3042 MPa
+  [Inner 4] p=10.3042 MPa, t0_guess=67246.3446 K
+    t0=60369.7376 K, tave=45501.4235 K, p_new=8.5617 MPa
+  [Inner 5] p=8.5617 MPa, t0_guess=63388.2245 K
+    t0=58236.1476 K, tave=43513.8230 K, p_new=7.5415 MPa
+  [Inner 6] p=7.5415 MPa, t0_guess=61147.9550 K
+    t0=57049.9084 K, tave=43015.7773 K, p_new=6.9940 MPa
+  [Inner 7] p=6.9940 MPa, t0_guess=59902.4039 K
+    t0=56319.8834 K, tave=42562.1566 K, p_new=6.6863 MPa
+  [Inner 8] p=6.6863 MPa, t0_guess=59135.8775 K
+    t0=55665.2473 K, tave=41379.2014 K, p_new=6.4438 MPa
+  [Inner 9] p=6.4438 MPa, t0_guess=58448.5097 K
+    t0=55377.7644 K, tave=41443.8345 K, p_new=6.3274 MPa
+  [Inner 10] p=6.3274 MPa, t0_guess=58146.6526 K
+    t0=55125.1675 K, tave=40987.1601 K, p_new=6.2350 MPa
+  ts=300.1815 K -> new tint=9699.8185 K
+                                %%%%%%%%%%%%%%%
+                           %%%%%%%%%%%%%%%%%%%%%%%%
+                        %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+                      %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+                    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+                   %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+                                    %%%%%%%%%%%%%%%%%%%%%%%%
+                                     %%%%%%%%%%%%%%%%%%%%%%%%
+                 ###############      %%%%%%%%%%%%%%%%%%%%%%%%
+                ##################     %%%%%%%%%%%%%%%%%%%%%%%
+                ###################     %%%%%%%%%%%%%%%%%%%%%%%
+                ####################     %%%%%%%%%%%%%%%%%%%%%%
+                #####################     %%%%%%%%%%%%%%%%%%%%%
+                ######################     %%%%%%%%%%%%%%%%%%%%
+                #######################     %%%%%%%%%%%%%%%%%%
+                 #######################     %%%%%%%%%%%%%%%%%
+                 ######################     %%%%%%%%%%%%%%%%%
+                  ####################     %%%%%%%%%%%%%%%%%
+                    #################     %%%%%%%%%%%%%%%%%
+                     ###############     %%%%%%%%%%%%%%%%
+                       ############     %%%%%%%%%%%%%%%
+                          ########     %%%%%%%%%%%%%%
+                                      %%%%%%%%%%%
+
+                 | The OpenMC Monte Carlo Code
+       Copyright | 2011-2025 MIT, UChicago Argonne LLC, and contributors
+         License | https://docs.openmc.org/en/latest/license.html
+         Version | 0.15.2
+     Commit Hash | e23760b0264c66fb7bb373aa0596801e5209d920
+       Date/Time | 2026-10-20 19:58:55
+   MPI Processes | 1
+  OpenMP Threads | 40
+
+ Reading settings XML file...
+ Reading cross sections XML file...
+ Reading materials XML file...
+ Reading geometry XML file...
+ Reading U233 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/U233.h5
+ Reading H2 from /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/H2.h5
+ Reading W180 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/W180.h5
+ Reading W182 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/W182.h5
+ Reading W183 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/W183.h5
+ Reading W184 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/W184.h5
+ Reading W186 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/W186.h5
+ Reading Be9 from /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/Be9.h5
+ Reading O16 from /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/O16.h5
+ Reading Al27 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/Al27.h5
+ Reading V50 from /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/V50.h5
+ Reading Fe56 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/Fe56.h5
+ Reading Ti48 from
+ /home/viktormai/cross_sections/endfb-vii.1-hdf5/neutron/Ti48.h5
+ Minimum neutron data temperature: 294 K
+ Maximum neutron data temperature: 100000 K
+ Reading tallies XML file...
+ Preparing distributed cell instances...
+ Reading plot XML file...
+ Writing summary.h5 file...
+ Maximum neutron transport energy: 20000000 eV for U233
+ Initializing source particles...
+
+ ====================>     K EIGENVALUE SIMULATION     <====================
+
+  Bat./Gen.      k            Average k
+  =========   ========   ====================
+        1/1    0.98986
+        2/1    0.99062
+        3/1    1.00812
+        4/1    1.00737
+        5/1    0.99608
+        6/1    0.99722
+        7/1    1.00233
+        8/1    0.98656
+        9/1    1.00028
+       10/1    0.99230
+       11/1    1.00919
+       12/1    0.99581    1.00250 +/- 0.00669
+       13/1    0.99840    1.00113 +/- 0.00410
+       14/1    1.01040    1.00345 +/- 0.00371
+       15/1    1.00513    1.00379 +/- 0.00289
+       16/1    1.00721    1.00436 +/- 0.00243
+       17/1    0.97289    0.99986 +/- 0.00494
+       18/1    0.98044    0.99743 +/- 0.00492
+       19/1    1.00263    0.99801 +/- 0.00438
+       20/1    0.99920    0.99813 +/- 0.00392
+       21/1    1.01087    0.99929 +/- 0.00373
+       22/1    1.00359    0.99965 +/- 0.00342
+       23/1    0.98704    0.99868 +/- 0.00329
+       24/1    1.00045    0.99880 +/- 0.00305
+       25/1    1.00913    0.99949 +/- 0.00292
+       26/1    1.00137    0.99961 +/- 0.00274
+       27/1    1.00630    1.00000 +/- 0.00260
+       28/1    0.98811    0.99934 +/- 0.00254
+       29/1    1.00716    0.99975 +/- 0.00244
+       30/1    1.00447    0.99999 +/- 0.00232
+       31/1    1.00615    1.00028 +/- 0.00223
+       32/1    1.01275    1.00085 +/- 0.00220
+       33/1    1.00053    1.00083 +/- 0.00210
+       34/1    1.00026    1.00081 +/- 0.00201
+       35/1    0.99909    1.00074 +/- 0.00193
+       36/1    0.99390    1.00048 +/- 0.00188
+       37/1    1.01150    1.00089 +/- 0.00185
+       38/1    1.00371    1.00099 +/- 0.00179
+       39/1    1.01401    1.00144 +/- 0.00178
+       40/1    0.99090    1.00109 +/- 0.00176
+       41/1    0.98885    1.00069 +/- 0.00174
+       42/1    0.98894    1.00032 +/- 0.00173
+       43/1    0.99648    1.00021 +/- 0.00168
+       44/1    0.99472    1.00005 +/- 0.00164
+       45/1    1.00112    1.00008 +/- 0.00159
+       46/1    0.99967    1.00006 +/- 0.00154
+       47/1    1.00124    1.00010 +/- 0.00150
+       48/1    0.98947    0.99982 +/- 0.00149
+       49/1    1.00425    0.99993 +/- 0.00145
+       50/1    0.99079    0.99970 +/- 0.00144
+ Creating state point statepoint.50.h5...
+
+ =======================>     TIMING STATISTICS     <=======================
+
+ Total time for initialization     = 2.8079e+00 seconds
+   Reading cross sections          = 2.6755e+00 seconds
+ Total time in simulation          = 1.1848e+02 seconds
+   Time in transport only          = 1.1821e+02 seconds
+   Time in inactive batches        = 2.0957e+01 seconds
+   Time in active batches          = 9.7526e+01 seconds
+   Time synchronizing fission bank = 1.2028e-01 seconds
+     Sampling source sites         = 1.0510e-01 seconds
+     SEND/RECV source sites        = 1.5023e-02 seconds
+   Time accumulating tallies       = 8.4402e-02 seconds
+   Time writing statepoints        = 8.4252e-03 seconds
+ Total time for finalization       = 2.9208e-04 seconds
+ Total time elapsed                = 1.2139e+02 seconds
+ Calculation Rate (inactive)       = 14315.1 particles/second
+ Calculation Rate (active)         = 12304.4 particles/second
+
+ ============================>     RESULTS     <============================
+
+ k-effective (Collision)     = 1.00062 +/- 0.00103
+ k-effective (Track-length)  = 0.99970 +/- 0.00144
+ k-effective (Absorption)    = 1.00056 +/- 0.00104
+ Combined k-effective        = 1.00038 +/- 0.00100
+ Leakage Fraction            = 0.00759 +/- 0.00009
+
+  OpenMC source updated. Relative source change = 1.957196e-02
+  Coupling power-profile change (diagnostic) = 1.957196e-02
+  Coupling temperature-profile change        = 2.150811e-03
+
+Fully coupled solve converged (temperature profile).
+
+Total wall-clock runtime: 1143.50 s
+
+=== Converged Solution ===
+T_wall solved   = 300.1815 K
+T_inner (r=rc)  = 9699.8185 K
+T_center        = 55125.1675 K
+T_ave           = 40987.1601 K
+p               = 6.2350 MPa
+af              = 0.6477265248 cm^-1
+hc              = 1.0792167486e-09 J/cm^2/s/K
+mdot            = 33879.4189 g/s
+area            = 370884.5576 cm^2
+qtot            = 8.1369e+09 W
+qint            = 41591.2283 W/cm^2
+2
